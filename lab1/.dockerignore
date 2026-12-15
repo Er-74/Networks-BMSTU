@@ -1,0 +1,6 @@
+*
+!go.mod
+!protocol/
+!protocol/*.go
+!server/
+!server/main.go
