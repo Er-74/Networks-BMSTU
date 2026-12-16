@@ -1,0 +1,6 @@
+services:
+  dns:
+    build: .
+    ports:
+      - "127.0.0.1:${DNS_PORT:-53}:5353/udp"
+    restart: unless-stopped
